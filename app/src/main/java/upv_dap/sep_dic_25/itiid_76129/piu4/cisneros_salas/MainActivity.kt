@@ -67,19 +67,19 @@ fun ModeSelectionPanel(
     Column(
         modifier = Modifier
             .selectableGroup()
-            .padding(16.dp)
+            .padding(start = 16.dp, top = 16.dp, end = 16.dp, bottom = 64.dp)
     ) {
         Text(
-            text = "Select Coloring Mode:",
+            text = "Seleccione el modo de color:",
             style = MaterialTheme.typography.titleMedium,
             modifier = Modifier.padding(bottom = 8.dp)
         )
         
         val radioOptions = listOf(
-            "Gradient" to MyGLRenderer.MODE_GRADIENT,
-            "Vertical Sections" to MyGLRenderer.MODE_VERTICAL,
-            "Horizontal Sections" to MyGLRenderer.MODE_HORIZONTAL,
-            "Faces" to MyGLRenderer.MODE_FACES
+            "Gradiente" to MyGLRenderer.MODE_GRADIENT,
+            "Secciones Verticales" to MyGLRenderer.MODE_VERTICAL,
+            "Secciones Horizontales" to MyGLRenderer.MODE_HORIZONTAL,
+            "Caras" to MyGLRenderer.MODE_FACES
         )
 
         radioOptions.forEach { (text, mode) ->
